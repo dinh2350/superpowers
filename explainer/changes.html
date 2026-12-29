@@ -37,7 +37,7 @@
         <p class="row pain"><b class="lbl">Vấn đề</b>Agent hỏi bạn những thứ mà tool tra được. Design doc là văn bản thuần, không có chỗ nói “làm sao biết nó chạy đúng”.</p>
         <ul>
           <li><code>references/research.md</code> (mới, 87 dòng): tra codebase, docs đúng version trong lockfile, DB chỉ đọc, log trước khi hỏi. Kết quả chia thành <b>Confirmed</b>, <b>My call</b>, <b>Yours to decide</b>; không có nguồn thì không được coi là phát hiện.</li>
-          <li>Design doc là một file HTML dựng từ <code>templates/design-doc.html</code> (mới, 165 dòng): Summary, Overview diagram, For your review, The design, Evidence.</li>
+          <li>Design doc là một file Markdown dựng từ <code>templates/design-doc.md</code> (mới): Summary, Overview diagram, For your review, The design, Evidence.</li>
           <li>Mục “how it will be verified”: kịch bản bạn sẽ thấy chạy, cùng unit, integration, e2e nào chứng minh nó. Test do một subagent riêng viết từ design doc, không viết từ code.</li>
           <li><code>builder-check-prompt.md</code> đọc được file HTML.</li>
         </ul>
@@ -119,7 +119,7 @@
     <div class="tbl-wrap"><table class="tbl wrapfirst">
       <thead><tr><th>Skill hoặc thư mục</th><th>Nhóm</th><th>Đổi gì</th><th>+ / −</th><th>Xem diff</th></tr></thead>
       <tbody>
-        <tr><td><a href="skills-detail/brainstorming.html">brainstorming</a></td><td>1</td><td>Bước tra cứu, design doc HTML, mục cách verify, builder check đọc HTML</td><td class="num">+327 / −24</td><td class="cmd"><code>git diff 22f0b46..HEAD -- skills/brainstorming</code></td></tr>
+        <tr><td><a href="skills-detail/brainstorming.html">brainstorming</a></td><td>1</td><td>Bước tra cứu, design doc Markdown theo mẫu, mục cách verify</td><td class="num">+327 / −24</td><td class="cmd"><code>git diff 22f0b46..HEAD -- skills/brainstorming</code></td></tr>
         <tr><td><a href="skills-detail/writing-plans.html">writing-plans</a></td><td>3, 4, 5</td><td>Test Strategy, Quality Gates, task e2e cuối, self-review thêm mục 6 và 7; gate theo file đổi khi baseline đỏ; cách dùng thư viện lấy từ docs</td><td class="num">+127 / −1</td><td class="cmd"><code>git diff 22f0b46..HEAD -- skills/writing-plans</code></td></tr>
         <tr><td><a href="skills-detail/test-driven-development.html">test-driven-development</a></td><td>3</td><td>Bảng Test Levels: unit và integration cùng vòng, e2e ngoài vòng</td><td class="num">+27 / −0</td><td class="cmd"><code>git diff 22f0b46..HEAD -- skills/test-driven-development</code></td></tr>
         <tr><td><a href="skills-detail/verification-before-completion.html">verification-before-completion</a></td><td>3, 4</td><td>Mục Quality Gates và End-to-End Evidence, script <code>verify-levels</code> (240 dòng, mới) và <code>changed-only</code> (74 dòng, mới), Red Flags và bào chữa mới</td><td class="num">+401 / −0</td><td class="cmd"><code>git diff 22f0b46..HEAD -- skills/verification-before-completion</code></td></tr>

@@ -291,8 +291,8 @@ order, and brainstorm them one at a time.
 
 Write one document. Your human partner reads it to approve it, and a
 talented builder in the domain could plan from it without going back to
-them. Start from `templates/design-doc.html` in this directory, so they
-can open it in a browser; the template shows each section. Fill every
+them. Start from `templates/design-doc.md` in this directory; the
+template shows each section. Fill every
 section, replace every `{{...}}`, and search the file for `{{` before you
 hand it over. Before you write it, short or full, read
 `references/written-design.md` in this directory: it says what goes in
@@ -304,7 +304,7 @@ links to. It goes straight to your human partner, without the builder
 check.
 
 **Where it goes:** in a software repo,
-`docs/superpowers/specs/YYYY-MM-DD-<topic>-design.html`, committed by path
+`docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md`, committed by path
 so nothing else already staged goes in with it:
 `git add -- "<path>" && git commit -m "<message>" -- "<path>"`.
 Otherwise, pick a sensible place and say where. Your human partner's
@@ -324,8 +324,7 @@ until the check is back. Sort what the builder asks into three piles:
   what gets built.
 
 Bring the "theirs" pile in one message, most important first. Update the
-document with their answers, then hand it over (give the path; it opens
-in a browser) with a short list of the
+document with their answers, then hand it over (give the path) with a short list of the
 calls you made so they can check those while reading. That's the only
 round of questions the check produces. Without a subagent tool, read the
 document as that builder yourself.

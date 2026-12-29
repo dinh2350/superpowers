@@ -115,7 +115,7 @@
     <div style="font-weight: 700; font-size: 15px; letter-spacing: .02em; color: var(--fact); margin-bottom: 8px;">THAY ĐỔI SO VỚI BẢN GỐC v7.0.2</div>
     <ul style="margin: 0 0 10px; padding-left: 20px;">
     <li>Thêm bước tra cứu trước khi hỏi (<code>references/research.md</code>): kết quả chia Confirmed, My call, Yours to decide; không có nguồn thì không phải phát hiện.</li>
-    <li>Design doc là file HTML dựng từ <code>templates/design-doc.html</code>.</li>
+    <li>Design doc là file Markdown dựng từ <code>templates/design-doc.md</code>.</li>
     <li>Design doc có mục “how it will be verified”: kịch bản bạn sẽ thấy và unit, integration, e2e nào chứng minh nó. Test do một subagent riêng viết từ design doc.</li>
     <li><code>builder-check-prompt.md</code> đọc được file HTML.</li>
     </ul>
@@ -309,7 +309,7 @@
     <h2>Từ lúc hiểu xong đến lúc được code</h2>
     <div class="split">
       <figure>
-        <svg viewBox="0 0 480 550" role="img" aria-label="Sau khi đủ hiểu: AI đưa 2 đến 3 hướng tiếp cận và bạn chọn một, chia cỡ việc, viết design doc HTML, chạy builder check nếu là project, bạn duyệt design doc, rồi mới tới writing-plans.">
+        <svg viewBox="0 0 480 550" role="img" aria-label="Sau khi đủ hiểu: AI đưa 2 đến 3 hướng tiếp cận và bạn chọn một, chia cỡ việc, viết design doc Markdown, chạy builder check nếu là project, bạn duyệt design doc, rồi mới tới writing-plans.">
           <defs>
             <marker id="ah-doc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
           </defs>
@@ -333,7 +333,7 @@
           <line class="ln" x1="130" y1="220" x2="130" y2="250" marker-end="url(#ah-doc)"/>
 
           <rect class="box" x="20" y="250" width="220" height="50" rx="8"/>
-          <text class="tb" x="130" y="280" text-anchor="middle">Viết design doc (HTML)</text>
+          <text class="tb" x="130" y="280" text-anchor="middle">Viết design doc (Markdown)</text>
           <text class="ts" x="256" y="264">mở được trong trình duyệt</text>
           <text class="ts" x="256" y="280">mục xác nhận / tự quyết có link</text>
           <text class="ts" x="256" y="296">trỏ tới phần Evidence</text>
