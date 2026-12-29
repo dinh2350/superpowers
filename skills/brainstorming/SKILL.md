@@ -25,6 +25,10 @@ why?
   one-off tool), where anything they left out has an obvious default.
   Build it, and say what you built and which defaults you chose.
   They'll tell you what to change.
+- **They don't know the territory** ("I've never done this", "I don't know
+  where to start"), and there's no research report on it yet. Use
+  superpowers:researching-unfamiliar-features first. If there is one (look
+  in `docs/superpowers/research/`), read it before you reply.
 - **Something non-trivial is missing.** Start the conversation.
 
 Before you start implementing, you must, in order:

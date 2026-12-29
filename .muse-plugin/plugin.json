@@ -39,6 +39,10 @@
         "path": "skills/requesting-code-review/SKILL.md"
       },
       {
+        "id": "researching-unfamiliar-features",
+        "path": "skills/researching-unfamiliar-features/SKILL.md"
+      },
+      {
         "id": "subagent-driven-development",
         "path": "skills/subagent-driven-development/SKILL.md"
       },
