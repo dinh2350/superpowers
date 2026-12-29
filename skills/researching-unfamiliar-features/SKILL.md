@@ -87,15 +87,21 @@ or Slack show a plan and its invoices, not at Stripe's docs.
 
 **Screenshots.** List six or more pages that would show the screens: help
 center articles first, then docs, changelog and launch posts, and reviews
-with walkthroughs. Then, for each page, run this skill's script by its
-absolute path:
+with walkthroughs, and setup guides written by partners. Then, for each page,
+run this skill's script by its absolute path. It needs only Node, so run it
+straight away, without listing the folder first:
 
 `node scripts/page-images.mjs PAGE_URL docs/superpowers/research/<report-name> <product>`
 
 It saves the page's images and prints each one's alt text and address. Many
 pages refuse, or have no images in their HTML: go to the next one. With a
-browser tool, capture those pages instead. Keep going until you have real
-screens from two products, or have tried ten pages.
+browser tool, capture those pages instead. If the script itself is refused or
+fails to start, do its job with `curl`: fetch the page, find the image
+addresses in its HTML, download them.
+
+Add a row to the report's Pages tried table for each page. You're done when
+you have kept real screens from two products, or the table has ten rows. When
+a product's pages don't give you any, switch to another product.
 
 **Open every image and look at it.** Keep the ones that show this feature
 and are readable, two to four per product; rename them for what they show
@@ -184,6 +190,7 @@ wasn't part of this conversation. Fix what fails:
 - Does "Where we stand today" match the code, with file links?
 - Is every `{{...}}` gone?
 - Does each diagram agree with the text and tables around it?
+- Are there kept screens from two products, or ten rows in Pages tried?
 - Does every image open, show what its caption says, and link to its source?
 - Is it free of secrets, customer data, and internal hostnames? It's going
   to be passed around.
@@ -282,9 +289,9 @@ sequenceDiagram
 
 ### Pages tried for screenshots
 
-| Page | Result |
-| --- | --- |
-| {{link}} | {{images kept, or why none: refused, no images, wrong screen}} |
+| # | Page | Result |
+| --- | --- | --- |
+| 1 | {{link}} | {{images kept, or why none: refused, no images, wrong screen}} |
 
 ### What we can learn
 
