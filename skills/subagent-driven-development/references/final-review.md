@@ -3,9 +3,20 @@
 Part of superpowers:subagent-driven-development. Every task in the plan is
 complete.
 
+### The plan's closing sections
+
+Finish the plan's own closing sections.
+The last task's brief ends at the first plan-level heading after that task
+(`task-brief` names it on stderr when it stops), so nothing from that heading
+to the end of the plan was in any task brief. Read those sections in the plan
+and run every check they name, comparing each `Expected:` line (dispatching a
+fix subagent if a check fails) before plan-level verification. Notes the
+author wrote about writing or handing off the plan (self-review, execution
+handoff) are not steps.
+
 ### Plan-level verification
 
-Before the final review, run
+Next, run
 `bash ../../verification-before-completion/scripts/verify-levels PLAN_FILE`
 by its absolute path, from the working tree you're executing in, with
 everything committed. It runs the plan's format, lint, typecheck, build,
@@ -59,7 +70,8 @@ superpowers:finishing-a-development-branch rejects one that is stale.
 Before you delete anything, collect every ledger line containing `Ruling:` —
 preflight rulings, parked findings, breaker adjudications, all of them — into
 your final message under "Rulings I made", in the order you made them, each
-with what it costs if wrong. The list is exhaustive: if the ledger holds a
+with what it costs if wrong, and every `minor (deferred)` line under
+"Deferred minors". Both lists are exhaustive: if the ledger holds a
 ruling, the list holds it. That list is the only place the decisions you
 took on your human partner's behalf reach them — they read it and rework
 whatever you got wrong. A ruling that dies with the workspace was a decision
