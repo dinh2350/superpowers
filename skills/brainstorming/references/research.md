@@ -50,8 +50,8 @@ only come from your human partner.
 
 ## Evidence
 
-Keep a note of each source as you go. The design doc's Evidence section
-needs them, and your human partner will click through to check you.
+Keep a note of each source as you go: your human partner may want to
+check you.
 
 - **Name each finding in plain words** ("Orders are written without a
   transaction"). Never label evidence with a number or code a reader has to
@@ -68,9 +68,9 @@ needs them, and your human partner will click through to check you.
   returned it.
 - **Code:** a relative link with the line, like
   `[orders.ts:42](src/api/orders.ts#L42)`.
-- **A query or log search has no link.** In a message, show the exact
+- **A query or log search has no link.** Show the exact
   read-only query or filter, the time window or date, and what it
-  returned. In the doc, that goes in the Evidence entry.
+  returned.
 
 ## Common Mistakes
 

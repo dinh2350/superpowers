@@ -91,13 +91,13 @@ Move the work forward, with one of these:
   shape: what they want, who it's for, and why, as far as they've said.
   Add what you found that bears on it: how the relevant parts work today
   and what the change would touch, laid out as Confirmed and My call.
-  Give each finding as what it means for what they asked; name each part the way their message does. If
+  Give each finding as what it means for what they asked; name each
+  part the way their message does. If
   their message used the code's own terms (a file, a function, a
   command, a ticket), where the finding comes from (the file and the
   function or setting) goes after it in parentheses. If their message
   has none, name the part as they'd see it (the login page, the list of
-  books), with no file or code names; the source goes in the design doc's
-  Evidence instead. If you found something they may not
+  books), with no file or code names; give the source when they ask. If you found something they may not
   have considered that would change what they're asking for or how it
   has to be built, like a constraint, a conflict, or a cheaper path, say
   so plainly. If it means their request can't do what they want it for,
@@ -289,19 +289,25 @@ order, and brainstorm them one at a time.
 
 ## The Written Design
 
-Write one document. Your human partner reads it to approve it, and a
-talented builder in the domain could plan from it without going back to
-them. Start from `templates/design-doc.md` in this directory; the
-template shows each section. Fill every
-section, replace every `{{...}}`, and search the file for `{{` before you
-hand it over. Before you write it, short or full, read
-`references/written-design.md` in this directory: it says what goes in
-each section, and in what order.
+Write a plain document a talented builder in the domain could plan
+from without going back to your human partner. Cover:
 
-For a small change, the short design is the Summary, For your review, and
-a line or two on each point of the design, plus Evidence for anything it
-links to. It goes straight to your human partner, without the builder
-check.
+- intent and the why
+- goals, non-goals, anti-goals
+- constraints
+- approaches (above)
+- the parts of the how they decided, as they decided them
+- how it will be verified, for software: what your human partner will
+  see working, in their terms (a few scenarios), and which of unit,
+  integration, and end-to-end tests prove it. Plan on all three; drop
+  one only with a line saying why it doesn't apply. A separate subagent
+  writes the tests from this document, never from the code that
+  implements it, so they check what was asked for and not what got built
+- what's left to the builder
+
+For a small change, the short design covers the same points in a line
+or two each and goes straight to your human partner, without the
+builder check.
 
 **Where it goes:** in a software repo,
 `docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md`, committed by path
@@ -324,7 +330,7 @@ until the check is back. Sort what the builder asks into three piles:
   what gets built.
 
 Bring the "theirs" pile in one message, most important first. Update the
-document with their answers, then hand it over (give the path) with a short list of the
+document with their answers, then hand it over with a short list of the
 calls you made so they can check those while reading. That's the only
 round of questions the check produces. Without a subagent tool, read the
 document as that builder yourself.
